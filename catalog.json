@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "release": "v1.0.0",
+  "sounds": [
+    {
+      "id": "soft-rain",
+      "group": "Water",
+      "title": "Soft rain",
+      "size": 1336037,
+      "sha256": "6c3bec2aa7a556c47cfdd784a20456e81a726fdb73500d6c47d26c5325f6ca51",
+      "author": "BlueBerry2100",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "slow-surf",
+      "group": "Water",
+      "title": "Slow surf",
+      "size": 991367,
+      "sha256": "ecd42cdcad3839402b989e4737982844c0592573e0c619953d3021d942b54d61",
+      "author": "BlueBerry2100",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "wind-in-reeds",
+      "group": "Wind",
+      "title": "Wind in reeds",
+      "size": 978156,
+      "sha256": "204afd6605c00cacdcc428ff3e2108ec4daad4f360ab474c9443233c55c696dc",
+      "author": "BlueBerry2100",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "valley-breeze",
+      "group": "Wind",
+      "title": "Valley breeze",
+      "size": 1501375,
+      "sha256": "56beabe255696947af2a5897a91f05322b0abb04a191bf540997ef7256c049a3",
+      "author": "BlueBerry2100",
+      "license": "CC0-1.0"
+    }
+  ]
+}
